@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mpumelelo Hlongwa | Software Developer</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+header h1{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 10%;
+flex-wrap:wrap;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.typing{
+color:#38bdf8;
+font-weight:bold;
+font-size:22px;
+}
+
+.hero img{
+width:320px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#0ea5e9;
+}
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+font-size:32px;
+margin-bottom:30px;
+color:#38bdf8;
+}
+
+.skills{
+max-width:600px;
+}
+
+.skill{
+margin-bottom:20px;
+}
+
+.skill-name{
+margin-bottom:5px;
+}
+
+.bar{
+background:#1e293b;
+height:10px;
+border-radius:10px;
+}
+
+.bar-fill{
+height:10px;
+background:#38bdf8;
+border-radius:10px;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-6px);
+}
+
+.project-card a{
+display:inline-block;
+margin-top:10px;
+padding:10px 18px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+.contact p{
+margin:8px 0;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Mpumelelo.dev</h1>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h2>Hello, I'm Mpumelelo Hlongwa</h2>
+
+<div class="typing" id="typing"></div>
+
+<p style="margin-top:20px">
+
+Aspiring Software and Applications Developer passionate about
+building technology solutions that solve real world problems.
+
+I am continuously learning, improving my coding skills and
+developing projects that contribute to my journey as a professional
+software developer.
+
+</p>
+
+<a class="btn" href="#projects">View Projects</a>
+
+<a class="btn" href="cv.pdf" target="_blank">Download CV</a>
+
+</div>
+
+<img src="mpumelelo.jpeg">
+
+</section>
+
+
+<section id="skills">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<div class="skill-name">HTML</div>
+<div class="bar"><div class="bar-fill" style="width:80%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">CSS</div>
+<div class="bar"><div class="bar-fill" style="width:70%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">JavaScript</div>
+<div class="bar"><div class="bar-fill" style="width:50%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Networking Fundamentals</div>
+<div class="bar"><div class="bar-fill" style="width:65%"></div></div>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2 class="section-title">My Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+
+<h3>Developer Portfolio Website</h3>
+
+<p>Personal portfolio website built using HTML and CSS.</p>
+
+<a href="https://github.com/yourusername/project1" target="_blank">
+View on GitHub
+</a>
+
+</div>
+
+
+<div class="project-card">
+
+<h3>Networking Tool</h3>
+
+<p>Basic networking project demonstrating IT and infrastructure knowledge.</p>
+
+<a href="https://github.com/yourusername/project2" target="_blank">
+View on GitHub
+</a>
+
+</div>
+
+
+<div class="project-card">
+
+<h3>Future Application Project</h3>
+
+<p>Upcoming software development project showcasing programming ability.</p>
+
+<a href="https://github.com/yourusername/project3" target="_blank">
+View on GitHub
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="contact">
+
+<p><strong>Name:</strong> Mpumelelo Hlongwa</p>
+<p><strong>Phone:</strong> 0789927828</p>
+<p><strong>Email:</strong> sbongisenihlongwa5@gmail.com</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Mpumelelo Hlongwa | Aspiring Software Developer</p>
+
+</footer>
+
+
+<script>
+
+const text = [
+"Aspiring Software Developer",
+"Applications Developer",
+"Passionate About Technology",
+"Future Software Engineer"
+];
+
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+(function type(){
+
+if(count === text.length){
+count = 0;
+}
+
+currentText = text[count];
+letter = currentText.slice(0, ++index);
+
+document.getElementById("typing").textContent = letter;
+
+if(letter.length === currentText.length){
+count++;
+index = 0;
+setTimeout(type,1000);
+}
+else{
+setTimeout(type,80);
+}
+
+})();
+
+</script>
+
+
+</body>
+</html>
